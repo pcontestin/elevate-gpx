@@ -71,7 +71,7 @@ export const LANGS = {
   },
 };
 
-state.lang = 'fr';
+state.lang = 'ca';
 state.T = LANGS[state.lang];
 
 // Modules that need to react to a language change (dropdown UI, empty-state

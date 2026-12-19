@@ -5,6 +5,6 @@ export const state = {
   map: null,
   cursorMarker: null,
   idCounter: 0,
-  lang: 'fr',
+  lang: 'ca',
   T: null,      // current language dictionary, set by i18n.setLang()
 };
