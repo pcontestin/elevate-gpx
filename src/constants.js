@@ -1,4 +1,4 @@
-export const TYPE_COLORS = { main: '#ff3355', escape: '#cc44ff', alt: '#00ff88' };
+export const TYPE_COLORS = { main: '#ff3355', escape: '#cc44ff', alt: '#008844' };
 export const TYPE_LABELS = { main: 'Principal', escape: 'Escape', alt: 'Alternative' }; // updated by applyLang
 export const JUNCTION_RADIUS = 0.08; // km — distance to consider a common point
 
