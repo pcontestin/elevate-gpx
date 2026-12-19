@@ -28,8 +28,8 @@ export function initLangDropdown() {
     flagEl.src = FLAGS[state.lang] || '';
   });
 
-  // Init with fr
-  selectLang('fr');
+  // Init with ca (default language)
+  selectLang('ca');
 
   document.getElementById('lang-current').addEventListener('click', e => {
     e.stopPropagation();
