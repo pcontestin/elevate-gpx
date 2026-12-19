@@ -23,5 +23,6 @@ export function initUpload() {
   dropZone.addEventListener('drop', e => { e.preventDefault(); dropZone.classList.remove('drag-over'); handleFiles(e.dataTransfer.files); });
   fileInput.addEventListener('change', e => { handleFiles(e.target.files); fileInput.value = ''; });
 
+  dropZone.addEventListener('click', () => fileInput.click());
   document.getElementById('empty-add-btn').addEventListener('click', () => fileInput.click());
 }
